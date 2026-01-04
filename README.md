@@ -11,7 +11,7 @@ The **Pinecone Semantic Navigator** is an interactive project designed to pull b
 
 As a data scientist, I often found that explaining "vector similarity" to non-technical stakeholders was like describing a color they’d never seen. Traditional databases store data in rigid rows and columns, but AI-driven search happens in a "semantic space."
 
-I built this project to bridge that gap—leveraging my passion for data visualization to turn complex mathematical proximities into a clear, visual story. **My goal is to make vector search intuitive, not just functional.**
+I built this project to bridge that gap, leveraging my passion for data visualization to turn complex mathematical proximities into a clear, visual story. **My goal is to make vector search intuitive, not just functional.**
 
 ---
 
