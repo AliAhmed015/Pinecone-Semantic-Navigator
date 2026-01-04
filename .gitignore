@@ -1,0 +1,57 @@
+# Python bytecode files
+*.pyc
+*.pyo
+__pycache__/
+
+# Python virtual environment
+venv/
+env/
+ENV/
+.venv/
+.idea/
+.vscode/
+
+# IDE specific files
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# PyInstaller
+*.spec
+
+# VSCode settings
+.vscode/
+
+# Testing
+.coverage
+nosetests.xml
+pytest.xml
+tox.ini
+*.log
+
+# MyPy
+.mypy_cache/
+
+# Pytest cache
+.cache/
+
+# Documentation
+*.rst
+build/
+
+# Miscellaneous
+*.DS_Store
+*.swp
+*.swo
+*.bak
+*.tmp
